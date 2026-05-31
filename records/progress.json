@@ -1,0 +1,27 @@
+{
+  "current_focus": "c-professional-exam",
+  "languages": {
+    "c": {
+      "status": "active",
+      "completed": 0,
+      "in_progress": 0,
+      "planned": 20
+    },
+    "cpp": {
+      "status": "placeholder"
+    },
+    "python": {
+      "status": "placeholder"
+    },
+    "rust": {
+      "status": "placeholder"
+    }
+  },
+  "problems": [
+    {"id": "001", "name": "reverse_string", "category": "string", "difficulty": "easy", "status": "planned"},
+    {"id": "002", "name": "safe_strlen", "category": "string", "difficulty": "easy", "status": "planned"},
+    {"id": "003", "name": "find_max_min", "category": "array", "difficulty": "easy", "status": "planned"},
+    {"id": "004", "name": "array_rotate", "category": "array", "difficulty": "medium", "status": "planned"},
+    {"id": "005", "name": "remove_duplicate", "category": "array", "difficulty": "medium", "status": "planned"}
+  ]
+}
