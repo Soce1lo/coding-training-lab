@@ -1,0 +1,30 @@
+# Build artifacts
+build/
+*.o
+*.out
+*.exe
+*.dSYM/
+
+# IDE
+.vscode/
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/c_cpp_properties.json
+.idea/
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.swp
+*.swo
+*~
+\#*\#
+
+# Compiled test binaries
+*_test
+
+# Python
+__pycache__/
+*.pyc
