@@ -1,0 +1,19 @@
+{
+    "editor.formatOnSave": true,
+    "files.associations": {
+        "*.h": "c"
+    },
+    "C_Cpp.default.cStandard": "c99",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/languages/c/common/include",
+        "${fileDirname}/src",
+        "${fileDirname}"
+    ],
+    "C_Cpp.default.compilerPath": "/usr/bin/clang",
+    "C_Cpp.clang_format_path": "/usr/bin/clang-format",
+    "C_Cpp.clang_format_style": "file",
+    "[c]": {
+        "editor.defaultFormatter": "ms-vscode.cpptools",
+        "editor.formatOnSave": true
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "C: debug current problem",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${fileDirname}/build/main",
+            "args": [],
+            "cwd": "${fileDirname}",
+            "preLaunchTask": "C: build current problem",
+            "stopAtEntry": false
+        }
+    ]
+}
